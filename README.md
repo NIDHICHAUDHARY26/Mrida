@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
+
 # 🌱 BioGeo-SOC: Soil Organic Carbon Inference System
 
 URL : https://soil-analysis-gujarat-villagelevel.streamlit.app/
@@ -36,28 +34,28 @@ BioGeo-SOC is an advanced machine learning system that predicts **Soil Organic C
 ### Installation
 
 1. **Clone the repository**
-```bash
+
 git clone https://github.com/yourusername/BioGeo_SOC_Inference.git
 cd BioGeo_SOC_Inference
-```
+
 
 2. **Install dependencies**
-```bash
+
 pip install -r requirements.txt
-```
+
 
 3. **Train the model** (First time only)
-```bash
+
 python src/train.py --augment
-```
+
 
 4. **Run the application**
-```bash
+
 streamlit run app.py
-```
+
 
 5. **Open your browser**
-Navigate to `http://localhost:8501`
+Navigate to `http://localhost:0000`
 
 ## 📁 Project Structure
 
@@ -666,29 +664,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📧 Contact
 
-For questions or feedback:
-- 📫 Create an issue on GitHub
-- 📧 Email: your.email@example.com
-- 🌐 Website: your-website.com
-
----
-
-## 📚 Citation
-
-If you use this project in your research, please cite:
-
-```bibtex
-@software{biogeo_soc_2026,
-  author = {Your Name},
-  title = {BioGeo-SOC: Soil Organic Carbon Prediction System},
-  year = {2026},
-  url = {https://github.com/YOUR_USERNAME/BioGeo_SOC_Inference}
-}
-```
-
----
 
 ## 🔮 Future Enhancements
 
@@ -704,6 +680,4 @@ If you use this project in your research, please cite:
 
 **Made with ❤️ for sustainable agriculture in Gujarat**
 
-*Version 1.0.0 - February 2026*
-=======
 *Version 1.0.0 - February 2026*
